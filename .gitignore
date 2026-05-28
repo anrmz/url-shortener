@@ -8,3 +8,12 @@ dist/
 build/
 .next/
 out/
+*.db
+coverage.out
+*.out
+url-shortener
+url-shortener.exe
+*.exe
+url-shortener.tar
+*.rar
+url-shortener-frontend.tar
